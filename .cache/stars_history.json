@@ -1,12 +1,12 @@
 {
-  "cursor/plugins": 21743,
-  "mattpocock/skills": 339859,
-  "bitcoin/bitcoin": 91131,
-  "thesysdev/openui": 17513,
-  "andrewyng/openworker": 20563,
-  "Universidade-Livre/ciencia-da-computacao": 21365,
-  "ravindu644/Droidspaces-OSS": 3213,
-  "BitterSecurity/Decepticon": 7348,
-  "Infisical/infisical": 31525,
-  "ChromeDevTools/chrome-devtools-mcp": 60721
+  "thesysdev/openui": 18547,
+  "mattpocock/skills": 340759,
+  "Infisical/infisical": 32171,
+  "bitcoin/bitcoin": 91379,
+  "cursor/plugins": 21985,
+  "jundot/omlx": 24569,
+  "unslothai/unsloth": 81354,
+  "Niko1221/Strata": 52374,
+  "ggml-org/llama.cpp": 137761,
+  "Alishahryar1/free-claude-code": 77540
 }
