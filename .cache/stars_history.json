@@ -1,12 +1,12 @@
 {
-  "Niko1221/Strata": 55102,
-  "thesysdev/openui": 19840,
-  "Infisical/infisical": 32782,
-  "bitcoin/bitcoin": 91907,
-  "unslothai/unsloth": 81844,
-  "jundot/omlx": 24865,
-  "andrewyng/openworker": 21696,
-  "jesdga95/basalt": 3678,
-  "ChromeDevTools/chrome-devtools-mcp": 61535,
-  "RinDig/icm-architect": 7756
+  "RinDig/icm-architect": 9555,
+  "thesysdev/openui": 21147,
+  "ChromeDevTools/chrome-devtools-mcp": 61978,
+  "helm/helm": 30644,
+  "ruvnet/ruflo": 83175,
+  "prettier/prettier": 52530,
+  "fluxcd/flux2": 8596,
+  "rohitg00/ai-engineering-from-scratch": 82129,
+  "elastic/elasticsearch": 78999,
+  "nodejs/node": 123672
 }
