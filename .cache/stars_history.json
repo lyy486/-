@@ -1,12 +1,12 @@
 {
-  "RinDig/icm-architect": 9555,
-  "thesysdev/openui": 21147,
-  "ChromeDevTools/chrome-devtools-mcp": 61978,
-  "helm/helm": 30644,
-  "ruvnet/ruflo": 83175,
-  "prettier/prettier": 52530,
-  "fluxcd/flux2": 8596,
-  "rohitg00/ai-engineering-from-scratch": 82129,
-  "elastic/elasticsearch": 78999,
-  "nodejs/node": 123672
+  "ChromeDevTools/chrome-devtools-mcp": 62586,
+  "ruvnet/ruflo": 83624,
+  "magnitudedev/magnitude": 13999,
+  "BitterSecurity/Decepticon": 9497,
+  "unslothai/unsloth": 82679,
+  "hindsightai/hindsight": 66945,
+  "mksglu/context-mode": 35213,
+  "PurpleDoubleD/locally-uncensored": 5749,
+  "langbot-app/LangBot": 20274,
+  "ethanplusai/sellbird": 9358
 }
