@@ -1,12 +1,12 @@
 {
-  "langbot-app/LangBot": 22783,
-  "hindsightai/hindsight": 70503,
-  "koala73/worldmonitor": 92757,
-  "mksglu/context-mode": 36350,
-  "MiniMax-AI/minimax-code": 3253,
-  "forcedotcom/sf-skills": 1456,
-  "cloudflare/security-audit-skill": 84721,
-  "KKKKhazix/khazix-skills": 23380,
-  "MervinPraison/PraisonAI": 9980,
-  "DietrichGebert/ponytail": 209045
+  "cloudflare/security-audit-skill": 85949,
+  "mksglu/context-mode": 37528,
+  "DietrichGebert/ponytail": 210126,
+  "langbot-app/LangBot": 23652,
+  "koala73/worldmonitor": 93293,
+  "zed-industries/gpui": 5771,
+  "BaaRai/ARTEX": 38712,
+  "PathOfBuildingCommunity/PathOfBuilding-PoE2": 2155,
+  "CopilotKit/OpenBot": 15369,
+  "NousResearch/hermes-agent": 270918
 }
