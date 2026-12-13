@@ -1,12 +1,12 @@
 {
-  "cloudflare/security-audit-skill": 85949,
-  "mksglu/context-mode": 37528,
-  "DietrichGebert/ponytail": 210126,
-  "langbot-app/LangBot": 23652,
-  "koala73/worldmonitor": 93293,
-  "zed-industries/gpui": 5771,
-  "BaaRai/ARTEX": 38712,
-  "PathOfBuildingCommunity/PathOfBuilding-PoE2": 2155,
-  "CopilotKit/OpenBot": 15369,
-  "NousResearch/hermes-agent": 270918
+  "DietrichGebert/ponytail": 211361,
+  "mksglu/context-mode": 38504,
+  "cloudflare/security-audit-skill": 86701,
+  "koala73/worldmonitor": 93861,
+  "NousResearch/hermes-agent": 271419,
+  "twobirdsfly/Hentai-Park": 10907,
+  "KeygraphHQ/shannon": 53152,
+  "AlexsJones/llmfit": 40023,
+  "shiyu-coder/Kronos": 48913,
+  "MervinPraison/PraisonAI": 10175
 }
