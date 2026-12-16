@@ -1,12 +1,12 @@
 {
-  "heygen-com/hyperframes": 106440,
-  "twobirdsfly/Hentai-Park": 17216,
-  "horizon-rust/horizon": 13824,
-  "mksglu/context-mode": 41061,
-  "NousResearch/hermes-agent": 272898,
-  "BitterSecurity/Decepticon": 15604,
-  "obra/superpowers": 338413,
-  "shiyu-coder/Kronos": 49401,
-  "mattpocock/skills": 348100,
-  "danieldaeschle/rusty-teams": 1715
+  "BitterSecurity/Decepticon": 17165,
+  "heygen-com/hyperframes": 107798,
+  "mattpocock/skills": 348978,
+  "horizon-rust/horizon": 14470,
+  "danieldaeschle/rusty-teams": 2234,
+  "openai/plugins": 9492,
+  "shanraisshan/claude-code-best-practice": 70677,
+  "Zaneris/passenger": 1663,
+  "jamwithai/production-agentic-rag-course": 10687,
+  "vllm-project/vllm-ascend": 3294
 }
