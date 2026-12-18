@@ -1,12 +1,12 @@
 {
-  "heygen-com/hyperframes": 109025,
-  "BitterSecurity/Decepticon": 18280,
-  "mattpocock/skills": 349967,
-  "shanraisshan/claude-code-best-practice": 71638,
-  "openai/plugins": 10438,
-  "danieldaeschle/rusty-teams": 2742,
-  "horizon-rust/horizon": 14957,
-  "jamwithai/production-agentic-rag-course": 11034,
-  "Zaneris/passenger": 1973,
-  "vllm-project/vllm-ascend": 3411
+  "mattpocock/skills": 351136,
+  "shanraisshan/claude-code-best-practice": 72784,
+  "BitterSecurity/Decepticon": 19396,
+  "openai/plugins": 11517,
+  "danieldaeschle/rusty-teams": 3122,
+  "Zaneris/passenger": 2209,
+  "google-gemini/gemini-skills": 6154,
+  "gofiber/fiber": 41028,
+  "commaai/openpilot": 65493,
+  "aquasecurity/trivy": 40888
 }
