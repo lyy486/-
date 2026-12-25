@@ -1,12 +1,12 @@
 {
-  "mlflow/mlflow": 29780,
-  "pydantic/pydantic": 30299,
-  "apache/kafka": 34501,
-  "solidjs/solid": 37244,
-  "sveltejs/svelte": 90282,
-  "golang/go": 138446,
-  "dmlc/xgboost": 29207,
-  "vllm-project/vllm": 99468,
-  "n8n-io/n8n": 215250,
-  "electron/electron": 124574
+  "nextlevelbuilder/ui-ux-pro-max-skill": 170613,
+  "google-gemini/demolab": 9631,
+  "google/skills": 27560,
+  "NVIDIA/NOCA": 12575,
+  "earendil-works/pi": 129539,
+  "stablyai/orca": 211838,
+  "kalil0321/reverse-api-engineer": 10480,
+  "f/prompts.chat": 181357,
+  "hacksider/Deep-Live-Cam": 102149,
+  "alibaba/open-code-review": 60971
 }
